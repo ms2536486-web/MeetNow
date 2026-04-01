@@ -1,0 +1,100 @@
+.meetVideoContainer {
+    position: relative;
+    height: 100vh;
+    width: 100vw;
+    background: #0d1117;
+    overflow: hidden;
+}
+
+.meetUserVideo {
+    position: absolute;
+    bottom: 80px;
+    left: 15px;
+    height: 180px;
+    width: 240px;
+    border-radius: 12px;
+    z-index: 10;
+    border: 2px solid rgba(255,255,255,0.2);
+    object-fit: cover;
+}
+
+.buttonContainers {
+    position: absolute;
+    width: 100vw;
+    bottom: 0;
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+    padding-block: 10px;
+    z-index: 10;
+}
+
+.buttonContainers svg {
+    font-size: 3rem;
+}
+
+.conferenceView {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    width: 70vw;
+    padding: 0;
+    gap: 0;
+}
+
+.conferenceView {
+    display: flex;
+    flex-wrap: wrap;
+    height: 100vh;
+    width: 70vw;
+}
+
+.conferenceView video {
+    object-fit: cover;
+    border-radius: 8px;
+}
+.chatRoom {
+    position: absolute;
+    height: 90vh;
+    right: 0;
+    top: 0;
+    background: #1a1a2e ;
+    border-radius: 10px 0 0 10px;
+    width: 28vw;
+    padding-inline: 20px;
+    z-index: 10;
+    color: white;
+}
+.chatContainer {
+    position: relative;
+    height: 100%;
+    color: white;
+}
+
+.chatContainer h1 {
+    color: white;
+}
+
+.chattingDisplay {
+    height: 75vh;
+    overflow-y: auto;
+    padding-top: 10px;
+    color: white;
+}
+
+.chattingDisplay p {
+    color: white;
+}
+
+.chattingArea {
+    position: absolute;
+    bottom: 10px;
+    display: flex;
+    gap: 10px;
+    width: 90%;
+}
+
+.chattingArea input {
+    color: white;
+}
